@@ -203,7 +203,8 @@ def main():
                 rel = float(np.linalg.norm(ours - theirs) /
                             max(np.linalg.norm(theirs), 1e-300))
                 md = float(np.abs(ours - theirs).max()) * 1e3
-        verdict = ("MATCHES IBM" if rel < 1e-5 else
+        verdict = ("no .solution file" if not nmatch else
+                   "MATCHES IBM" if rel < 1e-5 else
                    "close" if rel < 1e-3 else "MISMATCH")
         print(f"{case:<10}{n0:>10,}{int(c['N']):>10,}{len(c['eg']):>10,}"
               f"{len(c['pad_idx']):>8}{str(vset)[:15]:>16}{resid:>10.1e}"

@@ -62,4 +62,5 @@ python experiments/make_tables.py --results results/reference
 ## License
 
 Code and weights are released under the [MIT License](LICENSE). The benchmark designs
-keep the terms of their original sources.
+keep the terms of their original sources. [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
+covers the files in this repository that derive from them.

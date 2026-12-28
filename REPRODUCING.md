@@ -44,9 +44,35 @@ hf download ayadav55/mggo-pdn-benchmarks --repo-type dataset --local-dir data
 python data_prep/normalize_contest.py
 ```
 
-This gives the parsed systems of all 49 designs (`data/physics_cache/`), the original
-netlists (`data/raw/`) and the ICCAD golden maps (`data/normalized/`). The one design
-used to fit the channel basis is already in the repository.
+This gives the parsed systems of 37 of the 49 designs (`data/physics_cache/`), their
+original netlists (`data/raw/`) and the ICCAD golden maps (`data/normalized/`). The one
+design used to fit the channel basis is already in the repository.
+
+### IBM power grids
+
+The other 12 designs come from the IBM power grid benchmarks (S. R. Nassif, "Power grid
+analysis benchmarks", ASP-DAC 2008), which are not redistributed here. Download
+`ibmpg1.spice.bz2` to `ibmpg6.spice.bz2` from the
+[benchmark page](https://web.ece.ucsb.edu/~lip/PGBenchmarks/ibmpgbench.html) into
+`data/raw/ibmpg_bench/`, then build them:
+
+```bash
+python data_prep/ingest_ibmpg.py --cases ibmpg1 ibmpg2 ibmpg3 ibmpg4 ibmpg5 ibmpg6 --max-nodes 2000000
+```
+
+This runs on the CPU for several minutes and writes one system per supply net. The
+`.solution` files on the same page are optional. When they are present, uncompressed,
+the script also compares its voltages with them. SHA-256 of the netlists used for the
+results:
+
+```
+aaa6d3159e088719058084ee0a3d28d943a5bfead7e931165da9f28165ff385a  ibmpg1.spice.bz2
+244b6ade058e811965c64b612b0fc23ed38c1f48c03ab8d34c821ec98b2d7d0d  ibmpg2.spice.bz2
+12352f3ed5a413987a70415e3b5460834aa5b00e5961213d7947bdc3b2116e6e  ibmpg3.spice.bz2
+4f694e1684fab2547b8d06e7360ea9836d500cfa7c992df81cc5c2883cf94888  ibmpg4.spice.bz2
+be174fbd65956dc4f2d784ff6749fbfdc261d4b6e0e02ddc2ed6e73606855ae2  ibmpg5.spice.bz2
+2a50f2facf37a6a890cc718f323eaadcaf689cbe439a2886b1366d411dc239f8  ibmpg6.spice.bz2
+```
 
 ## 3. Run everything
 
@@ -109,7 +135,8 @@ The rows for other learned methods are quoted from their publications.
 
 ## Building the data from netlists (optional)
 
-The downloaded `data/physics_cache/` is ready to use. To rebuild it from `data/raw/`:
+The downloaded `data/physics_cache/` is ready to use. To rebuild it from `data/raw/`
+(the IBM line needs the netlists from section 2):
 
 ```bash
 python data_prep/normalize_contest.py

@@ -8,6 +8,9 @@ set -euo pipefail
 cd "$(dirname "$0")"
 PY=${PYTHON:-python}
 
+[ -f "${MGGO_ROOT:-.}/data/physics_cache/tech_real_ibmpg/ibmpg6_vdd.npz" ] || {
+    echo "Build the IBM power grids first (REPRODUCING.md, section 2)." >&2; exit 1; }
+
 # MGGO results
 $PY experiments/iccad_testcases.py
 MGGO_STAB=0 MGGO_CUDA_GRAPH=0 $PY experiments/setup_solve.py
