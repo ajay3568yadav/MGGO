@@ -1,0 +1,89 @@
+diff --git a/examples/amgx_capi.c b/examples/amgx_capi.c
+index 9c002d8..7821c96 100644
+--- a/examples/amgx_capi.c
++++ b/examples/amgx_capi.c
+@@ -2,11 +2,21 @@
+ //
+ // SPDX-License-Identifier: BSD-3-Clause
+ 
++#define _POSIX_C_SOURCE 199309L
+ #define MAX_MSG_LEN 4096
+ 
+ #include <stdio.h>
+ #include <stdlib.h>
+ #include <string.h>
++#include <time.h>
++
++/* --- MGGO repro instrumentation: separated setup/solve timing, iteration
++   count, and a -sol dump, which scripts/bench_amgx.py parses. --- */
++static double mggo_now(void) {
++    struct timespec ts;
++    clock_gettime(CLOCK_MONOTONIC, &ts);
++    return (double)ts.tv_sec + 1e-9 * (double)ts.tv_nsec;
++}
+ //#include "cuda_runtime.h"
+ 
+ /* CUDA error macro */
+@@ -470,6 +480,7 @@ int main(int argc, const char **argv)
+         if (row_coloring) { free(row_coloring); }
+     }
+ 
++    double mggo_setup_s = 0.0, mggo_solve_s = 0.0;
+     for(int r = 0; r < nrepeats; ++r)
+     {
+         if(r > 0) {
+@@ -478,9 +489,16 @@ int main(int argc, const char **argv)
+         }
+ 
+         /* solver setup */
++        double mggo_t0 = mggo_now();
+         AMGX_solver_setup(solver, A);
++        AMGX_solver_get_status(solver, &status);   /* forces device sync */
++        double mggo_t1 = mggo_now();
+         /* solver solve */
+         AMGX_solver_solve(solver, b, x);
++        AMGX_solver_get_status(solver, &status);   /* forces device sync */
++        double mggo_t2 = mggo_now();
++        mggo_setup_s = mggo_t1 - mggo_t0;
++        mggo_solve_s = mggo_t2 - mggo_t1;
+         /* example of how to change parameters between non-linear iterations */
+         //AMGX_config_add_parameters(&cfg, "config_version=2, default:tolerance=1e-12");
+         //AMGX_solver_solve(solver, b, x);
+@@ -495,6 +513,37 @@ int main(int argc, const char **argv)
+             print_callback("***Solver Failed\n", 0);
+         }
+     }
++    /* --- MGGO repro instrumentation: machine-readable result line --- */
++    {
++        int mggo_nit = -1;
++        AMGX_solver_get_iterations_number(solver, &mggo_nit);
++        printf("AMGXRESULT iters=%d\n", mggo_nit);
++        printf("setup:  %.9g s\n", mggo_setup_s);
++        printf("solve:  %.9g s\n", mggo_solve_s);
++
++        int mggo_sol = findParamIndex(argv, argc, "-sol");
++        if (mggo_sol != -1)
++        {
++            int nrows = 0, nb_x = 0, nb_y = 0;
++            AMGX_matrix_get_size(A, &nrows, &nb_x, &nb_y);
++            size_t nvals = (size_t)nrows * (size_t)nb_x;
++            int is_dbl = (AMGX_GET_MODE_VAL(AMGX_VecPrecision, mode) == AMGX_vecDouble);
++            void *buf = malloc(nvals * (is_dbl ? sizeof(double) : sizeof(float)));
++            AMGX_vector_download(x, buf);
++            FILE *fo = fopen(argv[mggo_sol + 1], "w");
++            if (fo)
++            {
++                for (size_t i = 0; i < nvals; ++i)
++                {
++                    double v = is_dbl ? ((double *)buf)[i] : (double)((float *)buf)[i];
++                    fprintf(fo, "%.17g\n", v);
++                }
++                fclose(fo);
++            }
++            free(buf);
++        }
++    }
++
+     /* example of how to print the residual history */
+     //int nit;
+     //double res;

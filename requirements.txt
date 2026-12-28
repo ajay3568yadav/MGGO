@@ -1,0 +1,15 @@
+# Versions used for the reported results (Python 3.12, CUDA 12.x).
+# Install PyTorch first from the index that matches your driver, for example:
+#   pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cu124
+torch==2.6.0
+triton==3.2.0
+numpy==2.5.2
+scipy==1.17.1
+pyamg==5.3.0
+
+# baselines
+nvmath-python==1.0.0
+nvidia-cudss-cu12==0.8.0.10
+
+# dataset download
+huggingface_hub

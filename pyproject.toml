@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mggo"
+version = "1.0.0"
+description = "Learned multigrid preconditioning for static IR drop analysis of power delivery networks"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.12"
+dependencies = ["numpy", "scipy", "torch", "triton", "pyamg"]
+
+[project.optional-dependencies]
+baselines = ["nvmath-python", "nvidia-cudss-cu12"]
+
+[tool.setuptools.packages.find]
+include = ["mggo*"]

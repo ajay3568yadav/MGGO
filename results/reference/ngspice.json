@@ -1,0 +1,345 @@
+[
+ {
+  "suite": "ICCAD'23 hidden",
+  "case": "testcase10",
+  "n": 159904,
+  "solve_ms": 29620.801429031417,
+  "completed": true
+ },
+ {
+  "suite": "ICCAD'23 hidden",
+  "case": "testcase13",
+  "n": 15764,
+  "solve_ms": 271.60999714396894,
+  "completed": true
+ },
+ {
+  "suite": "ICCAD'23 hidden",
+  "case": "testcase14",
+  "n": 15432,
+  "solve_ms": 214.60658498108387,
+  "completed": true
+ },
+ {
+  "suite": "ICCAD'23 hidden",
+  "case": "testcase15",
+  "n": 57492,
+  "solve_ms": 4507.86782708019,
+  "completed": true
+ },
+ {
+  "suite": "ICCAD'23 hidden",
+  "case": "testcase16",
+  "n": 55181,
+  "solve_ms": 1965.5726898927242,
+  "completed": true
+ },
+ {
+  "suite": "ICCAD'23 hidden",
+  "case": "testcase19",
+  "n": 180992,
+  "solve_ms": 126214.70802999102,
+  "completed": true
+ },
+ {
+  "suite": "ICCAD'23 hidden",
+  "case": "testcase20",
+  "n": 174268,
+  "solve_ms": 38495.76862505637,
+  "completed": true
+ },
+ {
+  "suite": "ICCAD'23 hidden",
+  "case": "testcase7",
+  "n": 85575,
+  "solve_ms": 10200.214616954327,
+  "completed": true
+ },
+ {
+  "suite": "ICCAD'23 hidden",
+  "case": "testcase8",
+  "n": 83014,
+  "solve_ms": 4927.342209964991,
+  "completed": true
+ },
+ {
+  "suite": "ICCAD'23 hidden",
+  "case": "testcase9",
+  "n": 166698,
+  "solve_ms": 89721.72080003656,
+  "completed": true
+ },
+ {
+  "suite": "Topology holdout",
+  "case": "set1_BeGAN_001_irreg_grid",
+  "n": 88081,
+  "solve_ms": 15245.785995852202,
+  "completed": true
+ },
+ {
+  "suite": "Topology holdout",
+  "case": "set1_BeGAN_043_irreg_grid",
+  "n": 21890,
+  "solve_ms": 578.9140439592302,
+  "completed": true
+ },
+ {
+  "suite": "Topology holdout",
+  "case": "set1_BeGAN_076_irreg_grid",
+  "n": 57919,
+  "solve_ms": 4338.509384077042,
+  "completed": true
+ },
+ {
+  "suite": "Topology holdout",
+  "case": "set1_BeGAN_1035_irreg_grid",
+  "n": 21894,
+  "solve_ms": 679.5629099942744,
+  "completed": true
+ },
+ {
+  "suite": "Topology holdout",
+  "case": "set1_BeGAN_1091_irreg_grid",
+  "n": 58195,
+  "solve_ms": 4407.0974288042635,
+  "completed": true
+ },
+ {
+  "suite": "Topology holdout",
+  "case": "set1_BeGAN_1159_irreg_grid",
+  "n": 170608,
+  "solve_ms": 111588.53425714187,
+  "completed": true
+ },
+ {
+  "suite": "Topology holdout",
+  "case": "set1_BeGAN_1221_irreg_grid",
+  "n": 169041,
+  "solve_ms": 94007.36393383704,
+  "completed": true
+ },
+ {
+  "suite": "Topology holdout",
+  "case": "set1_BeGAN_1279_irreg_grid",
+  "n": 88101,
+  "solve_ms": 13614.578376058489,
+  "completed": true
+ },
+ {
+  "suite": "ASAP7",
+  "case": "asap7_aes_reg_grid",
+  "n": 33345,
+  "solve_ms": 1080.3224679548293,
+  "completed": true
+ },
+ {
+  "suite": "ASAP7",
+  "case": "asap7_dynamic_node_reg_grid",
+  "n": 19520,
+  "solve_ms": 359.89015316590667,
+  "completed": true
+ },
+ {
+  "suite": "ASAP7",
+  "case": "asap7_ibex_irreg_grid",
+  "n": 25463,
+  "solve_ms": 573.0702360160649,
+  "completed": true
+ },
+ {
+  "suite": "ASAP7",
+  "case": "asap7_ibex_reg_grid",
+  "n": 25198,
+  "solve_ms": 541.5684569161385,
+  "completed": true
+ },
+ {
+  "suite": "ASAP7",
+  "case": "asap7_jpeg_irreg_grid",
+  "n": 79183,
+  "solve_ms": 30491.261221002787,
+  "completed": true
+ },
+ {
+  "suite": "ASAP7",
+  "case": "asap7_jpeg_reg_grid",
+  "n": 74169,
+  "solve_ms": 6469.550138805062,
+  "completed": true
+ },
+ {
+  "suite": "SkyWater130HD",
+  "case": "sky130hd_aes_irreg_grid",
+  "n": 116962,
+  "solve_ms": 13673.763951985165,
+  "completed": true
+ },
+ {
+  "suite": "SkyWater130HD",
+  "case": "sky130hd_aes_reg_grid",
+  "n": 108496,
+  "solve_ms": 4252.037605969235,
+  "completed": true
+ },
+ {
+  "suite": "SkyWater130HD",
+  "case": "sky130hd_dynamic_node_irreg_grid",
+  "n": 62390,
+  "solve_ms": 3740.2494999114424,
+  "completed": true
+ },
+ {
+  "suite": "SkyWater130HD",
+  "case": "sky130hd_dynamic_node_reg_grid",
+  "n": 58061,
+  "solve_ms": 1448.0948229320347,
+  "completed": true
+ },
+ {
+  "suite": "SkyWater130HD",
+  "case": "sky130hd_ibex_irreg_grid",
+  "n": 79619,
+  "solve_ms": 6481.76512401551,
+  "completed": true
+ },
+ {
+  "suite": "SkyWater130HD",
+  "case": "sky130hd_ibex_reg_grid",
+  "n": 73674,
+  "solve_ms": 2353.2964878249913,
+  "completed": true
+ },
+ {
+  "suite": "SkyWater130HD",
+  "case": "sky130hd_jpeg_irreg_grid",
+  "n": 280315,
+  "solve_ms": 105410.20751511678,
+  "completed": true
+ },
+ {
+  "suite": "SkyWater130HD",
+  "case": "sky130hd_jpeg_reg_grid",
+  "n": 257818,
+  "solve_ms": 23416.225309018046,
+  "completed": true
+ },
+ {
+  "suite": "IBM PG",
+  "case": "ibmpg1_gnd",
+  "n": 10242,
+  "solve_ms": 2682.3038668371737,
+  "completed": true
+ },
+ {
+  "suite": "IBM PG",
+  "case": "ibmpg1_vdd",
+  "n": 6085,
+  "solve_ms": 2682.3038668371737,
+  "completed": true
+ },
+ {
+  "suite": "IBM PG",
+  "case": "ibmpg2_gnd",
+  "n": 65228,
+  "solve_ms": 646668.4853790794,
+  "completed": true
+ },
+ {
+  "suite": "IBM PG",
+  "case": "ibmpg2_vdd",
+  "n": 61677,
+  "solve_ms": 646668.4853790794,
+  "completed": true
+ },
+ {
+  "suite": "IBM PG",
+  "case": "ibmpg3_gnd",
+  "n": 150687,
+  "solve_ms": 1200000.0,
+  "completed": false
+ },
+ {
+  "suite": "IBM PG",
+  "case": "ibmpg3_vdd",
+  "n": 134657,
+  "solve_ms": 1200000.0,
+  "completed": false
+ },
+ {
+  "suite": "IBM PG",
+  "case": "ibmpg4_gnd",
+  "n": 478094,
+  "solve_ms": 1200000.0,
+  "completed": false
+ },
+ {
+  "suite": "IBM PG",
+  "case": "ibmpg4_vdd",
+  "n": 474524,
+  "solve_ms": 1200000.0,
+  "completed": false
+ },
+ {
+  "suite": "IBM PG",
+  "case": "ibmpg5_gnd",
+  "n": 291382,
+  "solve_ms": 1200000.0,
+  "completed": false
+ },
+ {
+  "suite": "IBM PG",
+  "case": "ibmpg5_vdd",
+  "n": 248838,
+  "solve_ms": 1200000.0,
+  "completed": false
+ },
+ {
+  "suite": "IBM PG",
+  "case": "ibmpg6_gnd",
+  "n": 430337,
+  "solve_ms": 1200000.0,
+  "completed": false
+ },
+ {
+  "suite": "IBM PG",
+  "case": "ibmpg6_vdd",
+  "n": 403915,
+  "solve_ms": 1200000.0,
+  "completed": false
+ },
+ {
+  "suite": "GF180MCU",
+  "case": "gf180_aes_orfs",
+  "n": 23209,
+  "solve_ms": 986.9012399576604,
+  "completed": true
+ },
+ {
+  "suite": "GF180MCU",
+  "case": "gf180_riscv32i_orfs",
+  "n": 17434,
+  "solve_ms": 653.5145791713148,
+  "completed": true
+ },
+ {
+  "suite": "IHP SG13G2",
+  "case": "sg13g2_aes_orfs",
+  "n": 28649,
+  "solve_ms": 1012.6236991491169,
+  "completed": true
+ },
+ {
+  "suite": "IHP SG13G2",
+  "case": "sg13g2_jpeg_orfs",
+  "n": 127694,
+  "solve_ms": 12949.896326987073,
+  "completed": true
+ },
+ {
+  "suite": "IHP SG13G2",
+  "case": "sg13g2_riscv32i_orfs",
+  "n": 21226,
+  "solve_ms": 756.5000241156667,
+  "completed": true
+ }
+]

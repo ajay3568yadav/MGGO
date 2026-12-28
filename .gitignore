@@ -1,0 +1,30 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Datasets and caches are downloaded or built (see REPRODUCING.md).
+# Only the design that the channel basis is fitted on is tracked.
+data/*
+!data/physics_cache/
+data/physics_cache/*
+!data/physics_cache/tech_real_nangate45/
+data/physics_cache/tech_real_nangate45/*
+!data/physics_cache/tech_real_nangate45/nangate45_aes_reg.npz
+!data/hier_evo/
+data/hier_evo/*
+!data/hier_evo/tech_real_nangate45/
+data/hier_evo/tech_real_nangate45/*
+!data/hier_evo/tech_real_nangate45/nangate45_aes_reg.npz
+
+# Your own runs and newly trained weights
+results/*
+!results/reference/
+checkpoints/*
+!checkpoints/ng45_coarse_ft_best.pt
+!checkpoints/ng45_c4ch32_best.pt
+!checkpoints/classical_vcycle.pt
+
+third_party/AMGX/
+third_party/OpenROAD-flow-scripts/

@@ -1,0 +1,345 @@
+[
+ {
+  "suite": "ICCAD'23 hidden",
+  "case": "testcase10",
+  "n": 159904,
+  "setup_ms": 184.08500798977911,
+  "solve_ms": 7.048651110380888
+ },
+ {
+  "suite": "ICCAD'23 hidden",
+  "case": "testcase13",
+  "n": 15764,
+  "setup_ms": 12.773709837347269,
+  "solve_ms": 0.518319895491004
+ },
+ {
+  "suite": "ICCAD'23 hidden",
+  "case": "testcase14",
+  "n": 15432,
+  "setup_ms": 6.624693050980568,
+  "solve_ms": 0.42798416689038277
+ },
+ {
+  "suite": "ICCAD'23 hidden",
+  "case": "testcase15",
+  "n": 57492,
+  "setup_ms": 54.50851912610233,
+  "solve_ms": 2.5767090264707804
+ },
+ {
+  "suite": "ICCAD'23 hidden",
+  "case": "testcase16",
+  "n": 55181,
+  "setup_ms": 38.04276091977954,
+  "solve_ms": 1.8556038849055767
+ },
+ {
+  "suite": "ICCAD'23 hidden",
+  "case": "testcase19",
+  "n": 180992,
+  "setup_ms": 307.76447895914316,
+  "solve_ms": 11.656797956675291
+ },
+ {
+  "suite": "ICCAD'23 hidden",
+  "case": "testcase20",
+  "n": 174268,
+  "setup_ms": 181.98222294449806,
+  "solve_ms": 7.936978945508599
+ },
+ {
+  "suite": "ICCAD'23 hidden",
+  "case": "testcase7",
+  "n": 85575,
+  "setup_ms": 86.49285999126732,
+  "solve_ms": 3.984237788245082
+ },
+ {
+  "suite": "ICCAD'23 hidden",
+  "case": "testcase8",
+  "n": 83014,
+  "setup_ms": 55.039989994838834,
+  "solve_ms": 2.7853529900312424
+ },
+ {
+  "suite": "ICCAD'23 hidden",
+  "case": "testcase9",
+  "n": 166698,
+  "setup_ms": 260.2368101943284,
+  "solve_ms": 10.694229044020176
+ },
+ {
+  "suite": "Topology holdout",
+  "case": "set1_BeGAN_001_irreg_grid",
+  "n": 88081,
+  "setup_ms": 98.14173611812294,
+  "solve_ms": 4.713265923783183
+ },
+ {
+  "suite": "Topology holdout",
+  "case": "set1_BeGAN_043_irreg_grid",
+  "n": 21890,
+  "setup_ms": 15.405561774969101,
+  "solve_ms": 0.8419780060648918
+ },
+ {
+  "suite": "Topology holdout",
+  "case": "set1_BeGAN_076_irreg_grid",
+  "n": 57919,
+  "setup_ms": 48.966204980388284,
+  "solve_ms": 2.4967079516500235
+ },
+ {
+  "suite": "Topology holdout",
+  "case": "set1_BeGAN_1035_irreg_grid",
+  "n": 21894,
+  "setup_ms": 13.645852915942669,
+  "solve_ms": 0.843399902805686
+ },
+ {
+  "suite": "Topology holdout",
+  "case": "set1_BeGAN_1091_irreg_grid",
+  "n": 58195,
+  "setup_ms": 51.33360903710127,
+  "solve_ms": 2.6105300057679415
+ },
+ {
+  "suite": "Topology holdout",
+  "case": "set1_BeGAN_1159_irreg_grid",
+  "n": 170608,
+  "setup_ms": 272.719751810655,
+  "solve_ms": 11.382034979760647
+ },
+ {
+  "suite": "Topology holdout",
+  "case": "set1_BeGAN_1221_irreg_grid",
+  "n": 169041,
+  "setup_ms": 239.48760400526226,
+  "solve_ms": 10.9627740457654
+ },
+ {
+  "suite": "Topology holdout",
+  "case": "set1_BeGAN_1279_irreg_grid",
+  "n": 88101,
+  "setup_ms": 83.57114205136895,
+  "solve_ms": 4.55067097209394
+ },
+ {
+  "suite": "ASAP7",
+  "case": "asap7_aes_reg_grid",
+  "n": 33345,
+  "setup_ms": 19.676520954817533,
+  "solve_ms": 1.1353699956089258
+ },
+ {
+  "suite": "ASAP7",
+  "case": "asap7_dynamic_node_reg_grid",
+  "n": 19520,
+  "setup_ms": 10.094076162204146,
+  "solve_ms": 0.6282259710133076
+ },
+ {
+  "suite": "ASAP7",
+  "case": "asap7_ibex_irreg_grid",
+  "n": 25463,
+  "setup_ms": 13.962979894131422,
+  "solve_ms": 0.8312507998198271
+ },
+ {
+  "suite": "ASAP7",
+  "case": "asap7_ibex_reg_grid",
+  "n": 25198,
+  "setup_ms": 13.832453871145844,
+  "solve_ms": 0.8564989548176527
+ },
+ {
+  "suite": "ASAP7",
+  "case": "asap7_jpeg_irreg_grid",
+  "n": 79183,
+  "setup_ms": 129.13005822338164,
+  "solve_ms": 5.0486009567976
+ },
+ {
+  "suite": "ASAP7",
+  "case": "asap7_jpeg_reg_grid",
+  "n": 74169,
+  "setup_ms": 63.34601296111941,
+  "solve_ms": 2.9432401061058044
+ },
+ {
+  "suite": "SkyWater130HD",
+  "case": "sky130hd_aes_irreg_grid",
+  "n": 116962,
+  "setup_ms": 127.77412589639425,
+  "solve_ms": 6.834519095718861
+ },
+ {
+  "suite": "SkyWater130HD",
+  "case": "sky130hd_aes_reg_grid",
+  "n": 108496,
+  "setup_ms": 67.69733503460884,
+  "solve_ms": 4.652594216167927
+ },
+ {
+  "suite": "SkyWater130HD",
+  "case": "sky130hd_dynamic_node_irreg_grid",
+  "n": 62390,
+  "setup_ms": 52.62261116877198,
+  "solve_ms": 3.065485041588545
+ },
+ {
+  "suite": "SkyWater130HD",
+  "case": "sky130hd_dynamic_node_reg_grid",
+  "n": 58061,
+  "setup_ms": 37.26033307611942,
+  "solve_ms": 2.2583601530641317
+ },
+ {
+  "suite": "SkyWater130HD",
+  "case": "sky130hd_ibex_irreg_grid",
+  "n": 79619,
+  "setup_ms": 70.98867883905768,
+  "solve_ms": 4.21315198764205
+ },
+ {
+  "suite": "SkyWater130HD",
+  "case": "sky130hd_ibex_reg_grid",
+  "n": 73674,
+  "setup_ms": 39.13363302126527,
+  "solve_ms": 2.8088390827178955
+ },
+ {
+  "suite": "SkyWater130HD",
+  "case": "sky130hd_jpeg_irreg_grid",
+  "n": 280315,
+  "setup_ms": 379.94439294561744,
+  "solve_ms": 19.386956002563238
+ },
+ {
+  "suite": "SkyWater130HD",
+  "case": "sky130hd_jpeg_reg_grid",
+  "n": 257818,
+  "setup_ms": 230.9266459196806,
+  "solve_ms": 13.28923599794507
+ },
+ {
+  "suite": "IBM PG",
+  "case": "ibmpg1_gnd",
+  "n": 10242,
+  "setup_ms": 18.60512886196375,
+  "solve_ms": 0.6768291350454092
+ },
+ {
+  "suite": "IBM PG",
+  "case": "ibmpg1_vdd",
+  "n": 6085,
+  "setup_ms": 6.7631511483341455,
+  "solve_ms": 0.33179018646478653
+ },
+ {
+  "suite": "IBM PG",
+  "case": "ibmpg2_gnd",
+  "n": 65228,
+  "setup_ms": 325.22952393628657,
+  "solve_ms": 9.98981879092753
+ },
+ {
+  "suite": "IBM PG",
+  "case": "ibmpg2_vdd",
+  "n": 61677,
+  "setup_ms": 346.5813279617578,
+  "solve_ms": 10.502059943974018
+ },
+ {
+  "suite": "IBM PG",
+  "case": "ibmpg3_gnd",
+  "n": 150687,
+  "setup_ms": 755.5804029107094,
+  "solve_ms": 24.396067019551992
+ },
+ {
+  "suite": "IBM PG",
+  "case": "ibmpg3_vdd",
+  "n": 134657,
+  "setup_ms": 662.9150900989771,
+  "solve_ms": 21.806007949635386
+ },
+ {
+  "suite": "IBM PG",
+  "case": "ibmpg4_gnd",
+  "n": 478094,
+  "setup_ms": 14191.8056930881,
+  "solve_ms": 142.98170106485486
+ },
+ {
+  "suite": "IBM PG",
+  "case": "ibmpg4_vdd",
+  "n": 474524,
+  "setup_ms": 15013.793901074678,
+  "solve_ms": 146.49426797404885
+ },
+ {
+  "suite": "IBM PG",
+  "case": "ibmpg5_gnd",
+  "n": 291382,
+  "setup_ms": 2403.592578135431,
+  "solve_ms": 53.64038283005357
+ },
+ {
+  "suite": "IBM PG",
+  "case": "ibmpg5_vdd",
+  "n": 248838,
+  "setup_ms": 944.5528641808778,
+  "solve_ms": 36.94540914148092
+ },
+ {
+  "suite": "IBM PG",
+  "case": "ibmpg6_gnd",
+  "n": 430337,
+  "setup_ms": 1796.8890620395541,
+  "solve_ms": 64.77117887698114
+ },
+ {
+  "suite": "IBM PG",
+  "case": "ibmpg6_vdd",
+  "n": 403915,
+  "setup_ms": 1744.0251091029495,
+  "solve_ms": 61.07056909240782
+ },
+ {
+  "suite": "GF180MCU",
+  "case": "gf180_aes_orfs",
+  "n": 23209,
+  "setup_ms": 59.222716838121414,
+  "solve_ms": 1.2129361275583506
+ },
+ {
+  "suite": "GF180MCU",
+  "case": "gf180_riscv32i_orfs",
+  "n": 17434,
+  "setup_ms": 11.933134868741035,
+  "solve_ms": 0.7760981097817421
+ },
+ {
+  "suite": "IHP SG13G2",
+  "case": "sg13g2_aes_orfs",
+  "n": 28649,
+  "setup_ms": 12.564504984766245,
+  "solve_ms": 1.1658151634037495
+ },
+ {
+  "suite": "IHP SG13G2",
+  "case": "sg13g2_jpeg_orfs",
+  "n": 127694,
+  "setup_ms": 84.9206040147692,
+  "solve_ms": 5.494311917573214
+ },
+ {
+  "suite": "IHP SG13G2",
+  "case": "sg13g2_riscv32i_orfs",
+  "n": 21226,
+  "setup_ms": 9.411097969859838,
+  "solve_ms": 0.8674259297549725
+ }
+]
